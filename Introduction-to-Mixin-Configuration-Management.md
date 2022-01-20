@@ -62,7 +62,7 @@ public class SupermodGrimmix extends GrimmixController {
 }
 ```
 
-See? I told ya, it's not that complicated! Now Grimoire will automatically find and instantiate our controller during the startup, wherever it is. Of all values in the `@Grimmix` annotation the only mandatory one is `id`, which uniquely identifies your controller among others. Other ones are optional and serve only for the purposes of logging or helping other controllers establish the identity of your one, should they want to do that for some reason.
+See? I told ya, it's not that complicated! Now Grimoire will automatically find and instantiate this controller during the startup, wherever it is. Of all values in the `@Grimmix` annotation the only mandatory one is `id`, which uniquely identifies your controller among others. Other ones are optional and serve only for the purposes of logging or helping other controllers establish the identity of your one, should they want to do that for some reason.
 
 Of course, we're not done yet, as insofar all our newborn controller does is stand there not getting any work done. Suppose we want to make it load one of our mixin configurations. In such case we once again have to decide at which stage that configuration should be loaded - core loading or mod loading, as there are two methods in the `GrimmixController` class that we can override for that purpose - `GrimmixController#coreLoad` and `GrimmixController#modLoad` respectively. They both receive their own subclass of `IConfigRegistryEvent`, which we will use to register our configuration by invoking the `IConfigRegistryEvent#registerConfiguration` method.
 
