@@ -17,7 +17,7 @@ classpath 'com.integral.grimoire:GrimoireShenanigans:[1.5.3,)'
 3. Apply `grimoire-shenanigans` plugin somewhere after `forge`;
 4. Head over to your `gradle.properties`, or create some if you don't have yet. Here you want to define one property in particular: `mixinRefmapName`, which will reflect the name of your refmap. For instance: `mixinRefmapName=supermod.refmap.json`, or `mixinRefmapName=mixinstuff/supermod.refmap.json` if you don't feel like placing it in the root of your jar. Be sure to check out that you use this same refmap in your mixin configuration, and proceed;
 4. Run IDE-specific task to set up a project for it, either `eclipse` or `idea`;
-5. You're done!
+5. You're done! Now the Grimoire itself is placed in the list of your libraries, and everything it requires is configured and ready to be used.
 
 Yes, now you can go and open your IDE, and have fun making your mixins go *brrrrr*... as soon as you check out another article explaining how to make them go *brrrr* properly: [Introduction to Mixin Configuration Management](https://github.com/Aizistral-Studios/Grimoire/wiki/Introduction-to-Mixin-Configuration-Management)
 
