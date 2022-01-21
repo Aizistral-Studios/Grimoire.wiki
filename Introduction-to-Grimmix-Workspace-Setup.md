@@ -74,7 +74,7 @@ processResources {
 }
 ```
 
-It might be different depending on whether or not you are using my particular [fork of ForgeGradle](https://github.com/juanmuscaria/ForgeGradle) (which you really should be), but in that case things will only be simpler for you. Here we assume the default case of pristine buildscript shipped with latest 1.7.10 versions of Forge. If you're on the 1.12.2, and/or have some extra business going on in that little file of yours - don't worry, steps will be exactly the same, what we do here is really just for the purpose of demonstration.
+It might be different depending on whether or not you are using my particular [fork of ForgeGradle](https://github.com/juanmuscaria/ForgeGradle) (which you really should be), but in that case things will only be simpler for you. Here we assume the default case of more or less pristine buildscript shipped with latest 1.7.10 versions of Forge. If you're on the 1.12.2, and/or have some extra business going on in that little file of yours - don't worry, steps will be exactly the same, what we do here is really just for the purpose of demonstration.
 
 ### 1. Adding repository
 For now we only care about the `buildscript` block, which is this one:
