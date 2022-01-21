@@ -91,6 +91,8 @@ public void coreLoad(ICoreLoadEvent event) {
 
 Alternatively, you can use a version of that method which accepts `Predicate<String>` as argument, if you need to determine which configurations get loaded on case-by-case basis.
 
+## TODO Runtime config
+
 ## Epilogue
 
 This more or less concludes our brief introduction into how to load mixin configurations with the help of Grimoire. The possibilities are of course much more numerous, and what is presented above are just the simplest examples - more advanced matters will be covered in more advanced article (which is yet to be written).
