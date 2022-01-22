@@ -2,7 +2,7 @@ Witness, for in front of you resides the ultimate well of knowledge dedicated to
 
 Approach now, and follow me to the most sacred places of this domain, where you shall obtain the knowledge that other mortals can only dream of:
 - [Introduction to Grimmix Workspace Setup](https://github.com/Aizistral-Studios/Grimoire/wiki/Introduction-to-Grimmix-Workspace-Setup) - learn how to set up thy workspace guided by the holy light and will of Grimoire;
-- [Introduction to Mixin Configuration Management](https://github.com/Aizistral-Studios/Grimoire/wiki/Introduction-to-Mixin-Configuration-Management) - once your workspace and your soul are sufficiently prepared, you shall learn how to truly embrace the power our sacred API grants you, and be able to load your mixin configurations across all time and space.
+- [Introduction to Mixin Configuration Management](https://github.com/Aizistral-Studios/Grimoire/wiki/Introduction-to-Mixin-Configuration-Management) - once your workspace and your soul are sufficiently prepared, you shall learn how to embrace the power our sacred API grants you, and be able to load your mixin configurations across all time and space.
 
 For now, that will be it. Once your reverence to Grimoire and mastery of its holy mixin-loading techniques grow enough, you shall find your bath back to the Purgatory, and below shall reside keys to unlocking the true potential of power you shall serve as the vessel of. That space remains empty yet, however, until such time.
 
